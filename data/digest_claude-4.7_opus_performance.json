@@ -1,0 +1,14 @@
+{
+  "query": "claude-4.7 opus performance",
+  "source": "Hacker News Algolia API",
+  "articles": [
+    {
+      "title": "Show HN: I blind-tested 14 LLMs on a WP plugin task. Surprising Findings",
+      "url": "https://github.com/guilamu/llms-wordpress-plugin-benchmark/blob/main/README.md",
+      "author": "guilamu",
+      "points": 2,
+      "comments": 2,
+      "created_at": "2026-04-23T19:42:02Z"
+    }
+  ]
+}

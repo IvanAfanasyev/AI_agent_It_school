@@ -1,0 +1,46 @@
+{
+  "query": "artemis moon mission",
+  "source": "Hacker News Algolia API",
+  "articles": [
+    {
+      "title": "NASA Names Astronauts for Artemis Moon Mission",
+      "url": "https://www.bbc.com/news/science-environment-65165845",
+      "author": "belter",
+      "points": 38,
+      "comments": 31,
+      "created_at": "2023-04-03T16:03:33Z"
+    },
+    {
+      "title": "Nikon Z9 Aboard the Artemis II Moon Mission at the Last Minute",
+      "url": "https://petapixel.com/2026/04/02/a-nikon-z9-made-it-aboard-the-artemis-ii-moon-mission-at-the-last-minute/",
+      "author": "DASD",
+      "points": 11,
+      "comments": 2,
+      "created_at": "2026-04-03T20:47:41Z"
+    },
+    {
+      "title": "Show HN: Artemis.fyi - Real-time tracker for the Artemis II Moon mission",
+      "url": "https://artemis.fyi/",
+      "author": "dmk",
+      "points": 11,
+      "comments": 0,
+      "created_at": "2026-04-04T22:48:42Z"
+    },
+    {
+      "title": "NASA's – Artemis 1 Moon Mission – Live Updates",
+      "url": "https://www.space.com/news/live/nasa-artemis-1-moon-mission-updates",
+      "author": "Trouble_007",
+      "points": 9,
+      "comments": 0,
+      "created_at": "2022-08-28T22:22:54Z"
+    },
+    {
+      "title": "Final Steps Underway for NASA's First Crewed Artemis Moon Mission",
+      "url": "https://www.nasa.gov/missions/artemis/artemis-2/final-steps-underway-for-nasas-first-crewed-artemis-moon-mission/",
+      "author": "italophil",
+      "points": 8,
+      "comments": 5,
+      "created_at": "2026-01-10T01:50:12Z"
+    }
+  ]
+}
